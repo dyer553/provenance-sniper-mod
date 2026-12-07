@@ -1,0 +1,7 @@
+{
+  "package": "provenance-sniper-mod",
+  "target": "Provenance",
+  "version": "v3.7.1",
+  "arch": "x86_64",
+  "salt": "27f3f2"
+}
