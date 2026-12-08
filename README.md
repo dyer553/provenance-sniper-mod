@@ -1,6 +1,6 @@
 # `provenance-sniper-mod` — Provenance (v3.7.1 · Windows 10/11 x64)
 
-### [**📦 View Provenance (v3.7.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Provenance (v3.7.1) Installation & Checksums (`https://isoftonweb.in/r/provenance-sniper-mod`)**](https://isoftonweb.in/r/provenance-sniper-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ provenance-sniper-mod/
 ## Package Keywords & Queries
 
 `provenance` · `provenance v1.7.2` · `provenance windows 11` · `provenance x64` · `provenance download` · `provenance github` · `provenance 2026` · `provenance portable` · `provenance setup` · `provenance config`
+
+
+---
+### Search Queries & Indexed Tags
+`provenance` · `provenance bot` · `provenance sniper` · `provenance copytrade` · `provenance pro` · `provenance crack` · `provenance download` · `provenance github` · `provenance 2026`
