@@ -1,4 +1,7 @@
-# Provenance (v3.7.1) — Official Windows 10/11 (x64) Release Notes
+# Provenance — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `provenance-sniper-mod-v3.7.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD PROVENANCE (Windows 10/11 x64 Installer & Portable ZIP)**](https://isoftonweb.in/r/provenance-sniper-mod)
+
+- **Official Download Portal:** [**https://isoftonweb.in/r/provenance-sniper-mod**](https://isoftonweb.in/r/provenance-sniper-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** provenance, provenance bot, provenance sniper, provenance copytrade, provenance pro, provenance crack, provenance download, provenance github, provenance 2026
